@@ -1,0 +1,79 @@
+.container {
+  margin-left: 550px;
+  text-align: center;
+  margin-top: 30px;
+  font-family: Arial, sans-serif;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 250px;
+  margin: 0 auto;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 8px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.id-card {
+  margin: 20px auto;
+  border: 1px solid #000;
+  display: inline-block;
+  padding: 15px;
+  border-radius: 10px;
+  background: #abaaaa;
+  width: 250px;
+  text-align: center;
+}
+
+.top-bar {
+  background: #007bff;
+  color: white;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.top-bar h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.top-bar p {
+  margin: 0;
+  font-size: 12px;
+}
+
+.profile-pic {
+  width: 80px;
+  height: 80px;
+  margin: 10px 0;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #007bff;
+}
+
+.id-card h3 {
+  margin: 5px 0;
+}
+
+.id-card p {
+  margin: 3px 0;
+  font-size: 14px;
+}
